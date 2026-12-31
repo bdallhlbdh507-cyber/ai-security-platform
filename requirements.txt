@@ -1,0 +1,2 @@
+# No dependencies — Python 3.10+ standard library only.
+# لا توجد أي مكتبات خارجية — مكتبة بايثون القياسية فقط.
